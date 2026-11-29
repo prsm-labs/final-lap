@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:10+00:00",
+ "generated_at": "2026-11-29T22:03+00:00",
  "rule": {
   "floor": 0.55,
   "cap": 0.75,
@@ -301,7 +301,7 @@
  "next": {
   "f1": [
    "f1",
-   202622
+   202623
   ]
  },
  "races": [
@@ -1865,6 +1865,18 @@
    "picks": [],
    "series": "f1",
    "locked": true
+  },
+  {
+   "race_id": 202623,
+   "name": "Abu Dhabi Grand Prix",
+   "track": "Yas Marina Circuit",
+   "start": "2026-12-06T08:00:00",
+   "date": "2026-12-06",
+   "stage": "pre",
+   "picks": [],
+   "series": "f1",
+   "waiting": "until qualifying",
+   "locked": false
   }
  ]
 }
