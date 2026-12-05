@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:02+00:00",
+ "generated_at": "2026-12-05T17:01+00:00",
  "rule": {
   "floor": 0.55,
   "cap": 0.75,
@@ -1872,10 +1872,27 @@
    "track": "Yas Marina Circuit",
    "start": "2026-12-06T08:00:00",
    "date": "2026-12-06",
-   "stage": "pre",
-   "picks": [],
+   "stage": "post",
+   "picks": [
+    {
+     "driver_id": "russell",
+     "name": "George Russell",
+     "car": "63",
+     "team": "Mercedes",
+     "k": 5,
+     "prop": "top5",
+     "label": "Top 5 finish",
+     "chance": 0.6951,
+     "last": [
+      10,
+      5
+     ],
+     "start": 3,
+     "track": 0.769,
+     "trackN": 18
+    }
+   ],
    "series": "f1",
-   "waiting": "until qualifying",
    "locked": false
   }
  ]
