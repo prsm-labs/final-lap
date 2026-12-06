@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:07+00:00",
+ "generated_at": "2026-12-06T22:01+00:00",
  "rule": {
   "floor": 0.55,
   "cap": 0.75,
@@ -294,16 +294,11 @@
    "hits": 9
   },
   "f1": {
-   "n": 3,
-   "hits": 0
+   "n": 4,
+   "hits": 1
   }
  },
- "next": {
-  "f1": [
-   "f1",
-   202623
-  ]
- },
+ "next": {},
  "races": [
   {
    "race_id": 5689,
@@ -1889,7 +1884,9 @@
      ],
      "start": 3,
      "track": 0.769,
-     "trackN": 18
+     "trackN": 18,
+     "actual": 5,
+     "result": "hit"
     }
    ],
    "series": "f1",
