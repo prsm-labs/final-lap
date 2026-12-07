@@ -1,128 +1,128 @@
 {
  "stages": {
   "early": {
-   "team_s": 0.1949,
-   "rate_s": 0.9357,
-   "q_rate_s": 0.5282
+   "team_s": 0.1989,
+   "rate_s": 0.9614,
+   "q_rate_s": 0.5172
   },
   "early_front": 2.0,
-  "early_t10": 0.752,
+  "early_t10": 0.763,
   "pre": {
-   "team_s": 0.0971,
-   "rate_s": 0.862,
-   "q_rate_s": 0.4375,
-   "prac_l": 0.3659
+   "team_s": 0.1015,
+   "rate_s": 0.8877,
+   "q_rate_s": 0.4258,
+   "prac_l": 0.366
   },
   "pre_front": 1.75,
-  "pre_t10": 0.752,
+  "pre_t10": 0.766,
   "post": {
-   "grid_l": 0.8982,
-   "team_s": 0.2099,
-   "rate_s": 0.9324,
-   "prac_l": 0.1074
+   "grid_l": 0.8809,
+   "team_s": 0.202,
+   "rate_s": 0.9576,
+   "prac_l": 0.116
   },
   "post_front": 1.75,
-  "post_t10": 0.728
+  "post_t10": 0.736
  },
  "backtest": {
   "early": {
    "2024": {
     "races": 24,
     "auc_win": 0.886,
-    "auc_top5": 0.926,
+    "auc_top5": 0.925,
     "auc_top10": 0.862,
-    "fav_won": 0.25,
-    "fav_said": 0.192,
-    "top3_hits": 1.58,
-    "top5_hits": 3.67,
+    "fav_won": 0.333,
+    "fav_said": 0.191,
+    "top3_hits": 1.54,
+    "top5_hits": 3.58,
     "top10_hits": 7.88,
-    "win_logloss": 2.043,
-    "ll_win": 0.1483,
-    "ll_top3": 0.2836,
-    "ll_top5": 0.3104,
-    "ll_top10": 0.4697
+    "win_logloss": 2.039,
+    "ll_win": 0.1481,
+    "ll_top3": 0.2844,
+    "ll_top5": 0.3107,
+    "ll_top10": 0.4683
    },
    "2025": {
     "races": 24,
-    "auc_win": 0.925,
+    "auc_win": 0.923,
     "auc_top5": 0.901,
     "auc_top10": 0.797,
     "fav_won": 0.292,
-    "fav_said": 0.356,
-    "top3_hits": 1.88,
+    "fav_said": 0.355,
+    "top3_hits": 1.83,
     "top5_hits": 3.88,
     "top10_hits": 7.38,
-    "win_logloss": 1.638,
-    "ll_win": 0.1268,
-    "ll_top3": 0.2415,
-    "ll_top5": 0.3303,
-    "ll_top10": 0.5582
+    "win_logloss": 1.643,
+    "ll_win": 0.1272,
+    "ll_top3": 0.2427,
+    "ll_top5": 0.3312,
+    "ll_top10": 0.5577
    },
    "2026": {
-    "races": 22,
-    "auc_win": 0.914,
-    "auc_top5": 0.922,
-    "auc_top10": 0.856,
-    "fav_won": 0.227,
-    "fav_said": 0.299,
-    "top3_hits": 1.32,
-    "top5_hits": 3.36,
-    "top10_hits": 7.82,
-    "win_logloss": 1.801,
-    "ll_win": 0.1224,
-    "ll_top3": 0.2587,
-    "ll_top5": 0.3101,
-    "ll_top10": 0.4843
+    "races": 23,
+    "auc_win": 0.912,
+    "auc_top5": 0.925,
+    "auc_top10": 0.861,
+    "fav_won": 0.261,
+    "fav_said": 0.298,
+    "top3_hits": 1.35,
+    "top5_hits": 3.39,
+    "top10_hits": 7.74,
+    "win_logloss": 1.813,
+    "ll_win": 0.1231,
+    "ll_top3": 0.2575,
+    "ll_top5": 0.3078,
+    "ll_top10": 0.4766
    }
   },
   "pre": {
    "2024": {
     "races": 24,
-    "auc_win": 0.891,
+    "auc_win": 0.889,
     "auc_top5": 0.927,
     "auc_top10": 0.868,
     "fav_won": 0.333,
-    "fav_said": 0.209,
-    "top3_hits": 1.54,
+    "fav_said": 0.21,
+    "top3_hits": 1.58,
     "top5_hits": 3.67,
-    "top10_hits": 7.92,
-    "win_logloss": 2.016,
-    "ll_win": 0.1468,
+    "top10_hits": 7.96,
+    "win_logloss": 2.025,
+    "ll_win": 0.1473,
     "ll_top3": 0.2795,
-    "ll_top5": 0.3064,
-    "ll_top10": 0.4598
+    "ll_top5": 0.3065,
+    "ll_top10": 0.4602
    },
    "2025": {
     "races": 24,
     "auc_win": 0.93,
-    "auc_top5": 0.908,
+    "auc_top5": 0.909,
     "auc_top10": 0.807,
-    "fav_won": 0.292,
-    "fav_said": 0.374,
+    "fav_won": 0.25,
+    "fav_said": 0.38,
     "top3_hits": 1.92,
     "top5_hits": 3.88,
-    "top10_hits": 7.46,
-    "win_logloss": 1.638,
-    "ll_win": 0.1264,
-    "ll_top3": 0.2393,
-    "ll_top5": 0.3233,
-    "ll_top10": 0.5589
+    "top10_hits": 7.5,
+    "win_logloss": 1.629,
+    "ll_win": 0.1259,
+    "ll_top3": 0.2395,
+    "ll_top5": 0.3224,
+    "ll_top10": 0.5515
    },
    "2026": {
-    "races": 22,
-    "auc_win": 0.931,
-    "auc_top5": 0.932,
-    "auc_top10": 0.863,
-    "fav_won": 0.318,
-    "fav_said": 0.343,
-    "top3_hits": 1.55,
-    "top5_hits": 3.36,
-    "top10_hits": 7.77,
-    "win_logloss": 1.677,
-    "ll_win": 0.1153,
-    "ll_top3": 0.2418,
-    "ll_top5": 0.2939,
-    "ll_top10": 0.4761
+    "races": 23,
+    "auc_win": 0.93,
+    "auc_top5": 0.935,
+    "auc_top10": 0.867,
+    "fav_won": 0.304,
+    "fav_said": 0.297,
+    "top3_hits": 1.43,
+    "top5_hits": 3.52,
+    "top10_hits": 7.7,
+    "win_logloss": 1.735,
+    "ll_win": 0.1183,
+    "ll_top3": 0.2432,
+    "ll_top5": 0.2907,
+    "ll_top10": 0.4704
    }
   },
   "post": {
@@ -130,49 +130,49 @@
     "races": 24,
     "auc_win": 0.94,
     "auc_top5": 0.954,
-    "auc_top10": 0.905,
+    "auc_top10": 0.904,
     "fav_won": 0.458,
     "fav_said": 0.356,
     "top3_hits": 2.0,
     "top5_hits": 4.08,
-    "top10_hits": 8.25,
-    "win_logloss": 1.602,
-    "ll_win": 0.1223,
-    "ll_top3": 0.236,
-    "ll_top5": 0.2701,
-    "ll_top10": 0.4351
+    "top10_hits": 8.33,
+    "win_logloss": 1.607,
+    "ll_win": 0.1227,
+    "ll_top3": 0.2365,
+    "ll_top5": 0.27,
+    "ll_top10": 0.4353
    },
    "2025": {
     "races": 24,
     "auc_win": 0.977,
-    "auc_top5": 0.935,
-    "auc_top10": 0.841,
-    "fav_won": 0.625,
-    "fav_said": 0.521,
+    "auc_top5": 0.934,
+    "auc_top10": 0.84,
+    "fav_won": 0.667,
+    "fav_said": 0.522,
     "top3_hits": 2.21,
-    "top5_hits": 3.83,
-    "top10_hits": 7.58,
+    "top5_hits": 3.88,
+    "top10_hits": 7.54,
     "win_logloss": 1.025,
-    "ll_win": 0.0863,
-    "ll_top3": 0.1973,
-    "ll_top5": 0.2799,
-    "ll_top10": 0.5175
+    "ll_win": 0.0862,
+    "ll_top3": 0.1972,
+    "ll_top5": 0.2807,
+    "ll_top10": 0.5167
    },
    "2026": {
-    "races": 22,
-    "auc_win": 0.971,
+    "races": 23,
+    "auc_win": 0.969,
     "auc_top5": 0.941,
-    "auc_top10": 0.87,
-    "fav_won": 0.682,
-    "fav_said": 0.625,
-    "top3_hits": 1.86,
-    "top5_hits": 3.64,
-    "top10_hits": 7.82,
-    "win_logloss": 1.046,
-    "ll_win": 0.0762,
-    "ll_top3": 0.2198,
-    "ll_top5": 0.285,
-    "ll_top10": 0.496
+    "auc_top10": 0.873,
+    "fav_won": 0.652,
+    "fav_said": 0.613,
+    "top3_hits": 1.78,
+    "top5_hits": 3.7,
+    "top10_hits": 7.83,
+    "win_logloss": 1.102,
+    "ll_win": 0.0797,
+    "ll_top3": 0.224,
+    "ll_top5": 0.2861,
+    "ll_top10": 0.4874
    }
   }
  },
@@ -180,34 +180,34 @@
   {
    "said": 0.004,
    "won": 0.001,
-   "n": 1020
+   "n": 1042
   },
   {
    "said": 0.034,
-   "won": 0.014,
-   "n": 142
+   "won": 0.007,
+   "n": 137
   },
   {
-   "said": 0.073,
-   "won": 0.049,
-   "n": 102
+   "said": 0.072,
+   "won": 0.067,
+   "n": 105
   },
   {
-   "said": 0.143,
-   "won": 0.147,
-   "n": 75
+   "said": 0.144,
+   "won": 0.145,
+   "n": 76
   },
   {
-   "said": 0.27,
+   "said": 0.274,
    "won": 0.356,
    "n": 45
   },
   {
-   "said": 0.536,
-   "won": 0.603,
-   "n": 58
+   "said": 0.533,
+   "won": 0.593,
+   "n": 59
   }
  ],
  "fit_seasons": "2023-2026",
- "built": "2026-12-06T12:07-05:00"
+ "built": "2026-12-07T07:08-05:00"
 }
