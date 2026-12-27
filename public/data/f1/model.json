@@ -16,13 +16,13 @@
   "pre_front": 1.75,
   "pre_t10": 0.766,
   "post": {
-   "grid_l": 0.8809,
-   "team_s": 0.202,
-   "rate_s": 0.9576,
-   "prac_l": 0.116
+   "grid_l": 0.8818,
+   "team_s": 0.1999,
+   "rate_s": 0.9587,
+   "prac_l": 0.1156
   },
   "post_front": 1.75,
-  "post_t10": 0.736
+  "post_t10": 0.737
  },
  "backtest": {
   "early": {
@@ -162,17 +162,17 @@
     "races": 23,
     "auc_win": 0.969,
     "auc_top5": 0.941,
-    "auc_top10": 0.873,
+    "auc_top10": 0.874,
     "fav_won": 0.652,
-    "fav_said": 0.613,
+    "fav_said": 0.614,
     "top3_hits": 1.78,
     "top5_hits": 3.7,
-    "top10_hits": 7.83,
+    "top10_hits": 7.87,
     "win_logloss": 1.102,
-    "ll_win": 0.0797,
+    "ll_win": 0.0796,
     "ll_top3": 0.224,
-    "ll_top5": 0.2861,
-    "ll_top10": 0.4874
+    "ll_top5": 0.2859,
+    "ll_top10": 0.4865
    }
   }
  },
@@ -209,5 +209,5 @@
   }
  ],
  "fit_seasons": "2023-2026",
- "built": "2026-12-21T07:08-05:00"
+ "built": "2026-12-27T12:08-05:00"
 }
